@@ -1,8 +1,8 @@
 {"title": "Flood rescue 13 — Weather closing in", "group": "Flood rescue", "about": "Visibility drops, wind picks up and one drone has to go home.", "origin": [1.0, 1.0], "actions": [
-  {"t": 0, "action": "spawn", "uid": "POLICE-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "Police UAS 1", "alt": 0, "lat": 0.9725, "lon": 1.020845},
+  {"t": 0, "action": "spawn", "uid": "POLICE-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "Police UAS 1", "alt": 250, "lat": 0.9725, "lon": 1.020845},
   {"t": 50, "action": "mode", "uid": "POLICE-UAS-1", "mode": "orbit", "params": {"lat": 0.9725, "lon": 1.020845, "orbitCenter": [0.9725, 1.020845], "orbitRadius": 40, "orbitAngle": 0}},
   {"t": 100, "action": "start", "uid": "POLICE-UAS-1"},
-  {"t": 300, "action": "spawn", "uid": "POLICE-UAS-2", "type": "uas_rotary", "affiliation": "friend", "callsign": "Police UAS 2", "alt": 0, "lat": 0.9615, "lon": 1.033873},
+  {"t": 300, "action": "spawn", "uid": "POLICE-UAS-2", "type": "uas_rotary", "affiliation": "friend", "callsign": "Police UAS 2", "alt": 400, "lat": 0.9615, "lon": 1.033873},
   {"t": 350, "action": "mode", "uid": "POLICE-UAS-2", "mode": "orbit", "params": {"lat": 0.9615, "lon": 1.033873, "orbitCenter": [0.9615, 1.033873], "orbitRadius": 40, "orbitAngle": 0}},
   {"t": 400, "action": "start", "uid": "POLICE-UAS-2"},
   {"t": 600, "action": "spawn", "uid": "UTILITY-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "Utility UAS 1", "alt": 200, "lat": 0.995072, "lon": 1.001965},

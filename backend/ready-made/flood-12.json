@@ -43,8 +43,10 @@
   {"t": 22124, "action": "mode", "uid": "COUNTY-UAS-2", "mode": "inbound", "params": {"lat": 0.9805, "lon": 0.986103, "inboundStart": [0.9805, 0.986103], "inboundEnd": [0.9795, 1.020845], "inboundT": 0, "inboundSpeed": 16}},
   {"t": 26382, "action": "message", "from": "Air Coordinator", "text": "Police UAS 1 and 2, you're released from staging — begin public-facility and neighborhood damage assessment."},
   {"t": 26682, "action": "mode", "uid": "POLICE-UAS-1", "mode": "inbound", "params": {"lat": 0.967908, "lon": 1.028641, "inboundStart": [0.967908, 1.028641], "inboundEnd": [0.9725, 1.020845], "inboundT": 0, "inboundSpeed": 15}},
+  {"t": 26782, "action": "altitude", "uid": "POLICE-UAS-1", "alt": 250},
   {"t": 27082, "action": "mode", "uid": "POLICE-UAS-2", "mode": "inbound", "params": {"lat": 0.968408, "lon": 1.028206, "inboundStart": [0.968408, 1.028206], "inboundEnd": [0.9615, 1.033873], "inboundT": 0, "inboundSpeed": 15}},
   {"t": 33059, "action": "message", "from": "Air Coordinator", "text": "Military Helo 1 remains on standby for SAR, holding present position. Rescue Helo 1 available to retask for infrastructure support once fuel state permits."},
+  {"t": 36500, "action": "altitude", "uid": "POLICE-UAS-2", "alt": 400},
   {"t": 262882, "action": "message", "kind": "radio", "from": "County UAS 1", "text": "County UAS 1 on station, signal outage confirmed — mast down."},
   {"t": 274882, "action": "message", "kind": "radio", "from": "County UAS 2", "text": "County UAS 2 on station, route blocked by debris and standing water, not passable."},
   {"t": 454882, "action": "end"}

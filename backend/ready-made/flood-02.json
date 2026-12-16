@@ -39,6 +39,7 @@
   {"t": 42323, "action": "mode", "uid": "RESCUE-HELO-1", "mode": "inbound", "params": {"lat": 0.896206, "lon": 1.047282, "inboundStart": [0.896206, 1.047282], "inboundEnd": [0.997072, 1.000228], "inboundT": 0, "inboundSpeed": 65}},
   {"t": 42523, "action": "altitude", "uid": "RESCUE-HELO-1", "alt": 500},
   {"t": 43323, "action": "mode", "uid": "MILITARY-HELO-1", "mode": "inbound", "params": {"lat": 0.89593, "lon": 1.04684, "inboundStart": [0.89593, 1.04684], "inboundEnd": [0.993072, 0.995885], "inboundT": 0, "inboundSpeed": 70}},
+  {"t": 56000, "action": "altitude", "uid": "MILITARY-HELO-1", "alt": 350},
   {"t": 224036, "action": "altitude", "uid": "MILITARY-HELO-1", "alt": 550},
   {"t": 305793, "action": "message", "kind": "radio", "from": "Air Coordinator", "text": "County UAS 1 and County UAS 2 on station, beginning localized SAR overflight."},
   {"t": 313034, "action": "message", "from": "Air Coordinator", "text": "Fire UAS 1, Police UAS 1, and Police UAS 2 remain staged for now, not yet tasked."},

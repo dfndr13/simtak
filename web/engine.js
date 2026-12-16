@@ -705,7 +705,7 @@ function tick(unit){
     if(dist <= step){
       unit.lat = unit.inboundEnd[0]; unit.lon = unit.inboundEnd[1];
       unit.inboundT = 1;                 // arrived — one final CoT is sent below, then it ages out
-      stopTickTimer(unit);
+      if(unit.altTarget == null) stopTickTimer(unit);   // still climbing or descending: not done yet
     } else {
       const brng = bearingDeg(unit.lat, unit.lon, unit.inboundEnd[0], unit.inboundEnd[1]);
       const [nlat, nlon] = destPoint(unit.lat, unit.lon, brng, step);

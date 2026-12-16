@@ -1,5 +1,9 @@
 # SimTAK
 
+> **Using CloudTAK?** Get [SimTAK for CloudTAK](https://github.com/dfndr13/cloudtak-plugin-simtak)
+> instead. It is the main version and gets the new features. This standalone one
+> runs without CloudTAK and gets fixes only.
+
 A training simulator for TAK. A trainer runs drones, aircraft, fire engines,
 ambulances, patrol cars and other units from a web page, and SimTAK turns
 them into the same messages real devices send (Cursor on Target, "CoT").
