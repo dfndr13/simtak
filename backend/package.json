@@ -1,0 +1,20 @@
+{
+  "name": "simtak-backend",
+  "version": "0.1.0",
+  "description": "SimTAK — small standalone Node.js service that turns SimTAK front-end unit updates into real CoT and sends them to TAK Server. Uses CloudTAK's own @tak-ps/node-cot library for CoT construction, so output is guaranteed spec-correct rather than hand-built XML.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@tak-ps/node-cot": "^14.44.3",
+    "egm96-universal": "^1.1.1",
+    "express": "^4.19.2"
+  },
+  "license": "MIT",
+  "private": true
+}

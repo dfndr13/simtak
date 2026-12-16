@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+certs/
+scenarios/
+*.pem
+*.key
+*.p12
+.DS_Store
+area.json
+area.json.tmp

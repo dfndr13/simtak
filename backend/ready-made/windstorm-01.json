@@ -1,0 +1,21 @@
+{"title": "Windstorm 1 — Air units check in", "group": "Windstorm", "about": "The air coordinator brings four aircraft under control after a windstorm brings down a high-voltage line.", "origin": [1.0, 1.0], "actions": [
+  {"t": 0, "action": "spawn", "uid": "AIR-1", "type": "helicopter", "affiliation": "friend", "callsign": "Air 1", "alt": 0, "lat": 0.94997, "lon": 0.958809},
+  {"t": 0, "action": "spawn", "uid": "EMS-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "EMS UAS 1", "alt": 0, "lat": 0.99927, "lon": 0.990592},
+  {"t": 0, "action": "spawn", "uid": "FIRE-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "Fire UAS 1", "alt": 0, "lat": 0.99847, "lon": 0.992072},
+  {"t": 0, "action": "spawn", "uid": "UTILITY-UAS-1", "type": "uas_rotary", "affiliation": "friend", "callsign": "Utility UAS 1", "alt": 0, "lat": 0.934718, "lon": 0.993793},
+  {"t": 0, "action": "mode", "uid": "AIR-1", "mode": "manual", "params": {}},
+  {"t": 0, "action": "mode", "uid": "EMS-UAS-1", "mode": "manual", "params": {}},
+  {"t": 0, "action": "mode", "uid": "FIRE-UAS-1", "mode": "manual", "params": {}},
+  {"t": 0, "action": "mode", "uid": "UTILITY-UAS-1", "mode": "manual", "params": {}},
+  {"t": 100, "action": "start", "uid": "AIR-1"},
+  {"t": 100, "action": "start", "uid": "EMS-UAS-1"},
+  {"t": 100, "action": "start", "uid": "FIRE-UAS-1"},
+  {"t": 100, "action": "start", "uid": "UTILITY-UAS-1"},
+  {"t": 1000, "action": "message", "kind": "radio", "from": "Air Coordinator", "text": "Air 1, EMS UAS 1, Fire UAS 1, Utility UAS 1 — be ready for assignments. The EOC has tasks for each of you. I'll be your Air Coordinator for this operational period."},
+  {"t": 3000, "action": "message", "kind": "radio", "from": "Air 1", "text": "Air 1 acknowledges."},
+  {"t": 4000, "action": "message", "kind": "radio", "from": "EMS UAS 1", "text": "EMS UAS 1 acknowledges."},
+  {"t": 5000, "action": "message", "kind": "radio", "from": "Fire UAS 1", "text": "Fire UAS 1 acknowledges."},
+  {"t": 6000, "action": "message", "kind": "radio", "from": "Utility UAS 1", "text": "Utility UAS 1 acknowledges."},
+  {"t": 8000, "action": "fault", "id": "downed-hv-line", "lat": 0.943069, "lon": 0.990257, "label": "DOWNED HV LINE — SUBSTATION"},
+  {"t": 300000, "action": "end"}
+]}
