@@ -259,6 +259,7 @@ the military symbols may be missing.
 
 ```
 web/index.html           the trainer console, no build step
+web/engine.js            moves the units, spreads fires, records and plays scenarios  (tests: engine.test.js)
 web/placement.js         moves a scenario to another place
 backend/server.js        builds the messages, sends them, saves scenarios
 backend/orders.js        reads typed orders        (tests: orders.test.js)
