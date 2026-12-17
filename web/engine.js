@@ -73,7 +73,7 @@ const TYPE_META = {
   recon_gnd:       { label:'Recon / cavalry',  dim:'ground', uid:'CAV',  cot:'a-f-G-U-C-R', sidc:'10031000001213000000', modes:['manual','drive','pattern'], defaultAlt:0 },
   artillery:       { label:'Field artillery',  dim:'ground', uid:'ARTY', cot:'a-f-G-U-C-F', sidc:'10031000001303000000', modes:['manual','drive','pattern'], defaultAlt:0 },
   air_defense:     { label:'Air defense',      dim:'ground', uid:'ADA',  cot:'a-f-G-U-C-M', sidc:'10031000001307000000', modes:['manual','drive','pattern'], defaultAlt:0 },
-  engineer:        { label:'Engineer',         dim:'ground', uid:'ENG',  cot:'a-f-G-U-C-E', sidc:'10031000001407000000', modes:['manual','drive','pattern'], defaultAlt:0 },
+  engineer:        { label:'Engineer',         dim:'ground', uid:'ENGR', cot:'a-f-G-U-C-E', sidc:'10031000001407000000', modes:['manual','drive','pattern'], defaultAlt:0 },
   ground_combat:   { label:'Combat unit',      dim:'ground', uid:'GND',  cot:'a-f-G-U-C',   sidc:'10031000001209000000', modes:['manual','drive','pattern'], defaultAlt:0 },
   ground_vehicle:  { label:'Vehicle',          dim:'ground', uid:'VEH',  cot:'a-f-G-E-V',   sidc:'10031500001200000000', modes:['manual','drive','pattern'], defaultAlt:0 },
   armored_vehicle: { label:'Armored vehicle',  dim:'ground', uid:'AVEH', cot:'a-f-G-E-V-A', sidc:'10031500001201000000', modes:['manual','drive','pattern'], defaultAlt:0 },
